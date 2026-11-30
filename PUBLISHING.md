@@ -5,7 +5,7 @@ Une fois configuré, `git tag vX.Y.Z && git push origin vX.Y.Z` publie le jar su
 ## 1. Créer les projets (à faire toi-même, une seule fois)
 
 ### Modrinth — https://modrinth.com/dashboard/projects → *Create a project*
-- Name : `MysticalEntro AE` · URL/slug : `mysticalentro-ae` (libre au moment de l'écriture)
+- Icon : `docs/icon.png` · Name : `MysticalEntro AE` · URL/slug : `mysticalentro-ae` (libre au moment de l'écriture)
 - Summary : *A Mystical Agriculture seed for the Extended AE Entro Crystal.*
 - Type : Mod · Visibility : Public
 - Ensuite : Categories `technology`, `magic` ; Client & server : *required / required* ; License `MIT` ;
@@ -65,7 +65,7 @@ Budding Entroized Fluix.
   4 Entro Crystal + 4 Supremium Essence + Prosperity Seed Base — crafting table or Infusion Altar.
 - **Essence**: 8 Entro Essence → 4 Entro Crystal.
 
-**Requires**: NeoForge 1.21.1, Mystical Agriculture, Cucumber, Extended AE, Applied Energistics 2.
+**Requires** (NeoForge 1.21, 1.21.1 or 26.1.2): Mystical Agriculture, Cucumber, Extended AE, Applied Energistics 2.
 
-Not available on Fabric (Mystical Agriculture has no Fabric port) or on Forge 1.20.1
-(Extended AE 1.20.1 has no Entro system).
+Not available on Fabric (Mystical Agriculture has no Fabric port) or on Forge
+(Extended AE on Forge is 1.20.1 only, without the Entro system).

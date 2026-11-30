@@ -11,3 +11,5 @@ plugins {
 }
 
 rootProject.name = 'mysticalentro'
+
+include 'neoforge-1.21.1', 'neoforge-26.1.2'

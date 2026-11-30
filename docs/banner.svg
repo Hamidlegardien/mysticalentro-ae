@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#062a2e"/>
+      <stop offset="1" stop-color="#0b4a46"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#65E883"/>
+      <stop offset="0.55" stop-color="#039B8F"/>
+      <stop offset="1" stop-color="#036674"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="240" rx="16" fill="url(#bg)"/>
+  <g opacity="0.12" fill="#65E883">
+    <polygon points="820,20 860,90 820,160 780,90"/>
+    <polygon points="900,110 925,150 900,190 875,150"/>
+    <polygon points="60,150 80,185 60,220 40,185"/>
+  </g>
+  <g transform="translate(120,120)">
+    <polygon points="0,-90 52,-20 0,70 -52,-20" fill="url(#gem)"/>
+    <polygon points="0,-90 -52,-20 -18,-20" fill="#F4FFB5" opacity="0.55"/>
+    <polygon points="0,-90 0,70 52,-20" fill="#036674" opacity="0.45"/>
+    <path d="M -38,78 Q -20,58 0,70 Q 20,58 38,78" stroke="#7BC043" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="230" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#E9FFF6">MysticalEntro <tspan fill="#65E883">AE</tspan></text>
+  <text x="232" y="165" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#9FD9CC">Grow the Extended AE Entro Crystal with Mystical Agriculture</text>
+</svg>

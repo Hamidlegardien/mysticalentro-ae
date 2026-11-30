@@ -36,7 +36,7 @@
 </table>
 
 - La recette de la graine est **générée par Mystical Agriculture** : même motif que toutes les graines tier 5
-  (table de craft 3×3 ou Infusion Altar).
+  : **Infusion Altar** (Prosperity Seed Base sur l'autel, 4 Entro Crystal + 4 Supremium Essence sur les 8 piédestaux). La version table de craft 3×3 n'existe que si `seedCraftingRecipes` est activé dans la config de Mystical Agriculture (désactivé par défaut).
 - Essence → crystal : `EEE / E E / EEE` → **4 Entro Crystal**.
 - Graine, essence et fleur sont teintées à la couleur de l'Entro Crystal (`#039B8F`).
 - **Botany Pots** (1.21 / 1.21.1) : la graine pousse dans un Botany Pot si [Botany Pots – Mystical Agriculture Compat](https://modrinth.com/mod/botany-pots-mystical-agriculture-compat) est installé (sol : Supremium Farmland). Ce mod n'existe pas en 26.1.2.

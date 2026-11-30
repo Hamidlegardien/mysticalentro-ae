@@ -35,8 +35,12 @@
   </tr>
 </table>
 
-- La recette de la graine est **générée par Mystical Agriculture** : même motif que toutes les graines tier 5
-  : **Infusion Altar** (Prosperity Seed Base sur l'autel, 4 Entro Crystal + 4 Supremium Essence sur les 8 piédestaux). La version table de craft 3×3 n'existe que si `seedCraftingRecipes` est activé dans la config de Mystical Agriculture (désactivé par défaut).
+- La graine se fabrique **uniquement sur l'Infusion Altar** : Prosperity Seed Base sur l'autel,
+  4 Entro Crystal + 4 Supremium Essence sur les 8 piédestaux. Recette générée par Mystical Agriculture,
+  comme pour toutes les graines tier 5. Pas de recette à la table de craft, même si `seedCraftingRecipes`
+  est activé dans la config de Mystical Agriculture.
+- **JEI** : les deux recettes (autel et essence → crystal) s'affichent dans JEI, via l'intégration JEI
+  de Mystical Agriculture. Rien à installer en plus que JEI.
 - Essence → crystal : `EEE / E E / EEE` → **4 Entro Crystal**.
 - Graine, essence et fleur sont teintées à la couleur de l'Entro Crystal (`#039B8F`).
 - **Botany Pots** (1.21 / 1.21.1) : la graine pousse dans un Botany Pot si [Botany Pots – Mystical Agriculture Compat](https://modrinth.com/mod/botany-pots-mystical-agriculture-compat) est installé (sol : Supremium Farmland). Ce mod n'existe pas en 26.1.2.
@@ -101,7 +105,7 @@ Un jar par version dans `neoforge-*/build/libs/`. Java 21 et 25 sont télécharg
 Les dépendances viennent du maven Modrinth (`maven.modrinth:*`) : le maven officiel `maven.blakesmods.com`
 répondait 404 au moment de l'écriture.
 
-Tester en jeu (AE2 + Extended AE inclus) : `./gradlew :neoforge-1.21.1:runClient` ou `:neoforge-26.1.2:runClient`.
+Tester en jeu (AE2, Extended AE et JEI inclus) : `./gradlew :neoforge-1.21.1:runClient` ou `:neoforge-26.1.2:runClient`.
 
 Pousser un tag `vX.Y.Z` crée la release GitHub ; la publication Modrinth/CurseForge est décrite dans
 [PUBLISHING.md](PUBLISHING.md).

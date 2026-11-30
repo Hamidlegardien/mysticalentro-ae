@@ -44,6 +44,7 @@ subprojects {
         runtimeOnly "maven.modrinth:extended-ae:${extendedae_version}"
         runtimeOnly "maven.modrinth:glodium:${glodium_version}"
         runtimeOnly "maven.modrinth:guideme:${guideme_version}"
+        runtimeOnly "maven.modrinth:jei:${jei_version}" // to see the altar recipe in dev runs
     }
 
     tasks.named('processResources', ProcessResources) {

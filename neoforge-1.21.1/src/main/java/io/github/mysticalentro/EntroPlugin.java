@@ -29,6 +29,8 @@ public final class EntroPlugin implements IMysticalAgriculturePlugin {
     @Override
     public void configure(PluginConfig config) {
         config.setModId(MysticalEntro.MOD_ID);
+        // Infusion Altar only, even when a pack turns on MA's seedCraftingRecipes.
+        config.disableDynamicSeedCraftingRecipes();
     }
 
     @Override

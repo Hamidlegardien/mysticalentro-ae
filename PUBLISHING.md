@@ -9,7 +9,7 @@ Une fois configuré, `git tag vX.Y.Z && git push origin vX.Y.Z` publie le jar su
 - Summary : *A Mystical Agriculture seed for the Extended AE Entro Crystal.*
 - Type : Mod · Visibility : Public
 - Ensuite : Categories `technology`, `magic` ; Client & server : *required / required* ; License `MIT` ;
-  Source : `https://github.com/Hamidlegardien/mysticalentro` ; Description : coller la section ci-dessous.
+  Source : `https://github.com/Hamidlegardien/mysticalentro-ae` ; Description : coller la section ci-dessous.
 - Le projet passe en revue par Modrinth après le premier fichier uploadé.
 
 ### CurseForge — https://authors.curseforge.com/#/projects/create
@@ -27,7 +27,7 @@ Ne colle jamais ces tokens dans un fichier du dépôt ni dans une conversation.
 
 ## 3. Les donner à GitHub
 
-Dans https://github.com/Hamidlegardien/mysticalentro/settings → *Secrets and variables → Actions* :
+Dans https://github.com/Hamidlegardien/mysticalentro-ae/settings → *Secrets and variables → Actions* :
 
 | Onglet | Nom | Valeur |
 |---|---|---|

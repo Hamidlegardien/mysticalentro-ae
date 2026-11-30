@@ -7,8 +7,8 @@ modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
 logoFile="mysticalentro.png"
-displayURL="https://github.com/Hamidlegardien/mysticalentro"
-issueTrackerURL="https://github.com/Hamidlegardien/mysticalentro/issues"
+displayURL="https://github.com/Hamidlegardien/mysticalentro-ae"
+issueTrackerURL="https://github.com/Hamidlegardien/mysticalentro-ae/issues"
 description='''Adds a Mystical Agriculture seed for the Extended AE Entro Crystal.'''
 
 [[dependencies.${mod_id}]]

@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hamidlegardien/mysticalentro/releases/latest"><img src="https://img.shields.io/github/v/release/Hamidlegardien/mysticalentro?style=for-the-badge&color=039B8F" alt="Release"></a>
-  <a href="https://github.com/Hamidlegardien/mysticalentro/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/Hamidlegardien/mysticalentro/build.yml?style=for-the-badge" alt="Build"></a>
+  <a href="https://github.com/Hamidlegardien/mysticalentro-ae/releases/latest"><img src="https://img.shields.io/github/v/release/Hamidlegardien/mysticalentro-ae?style=for-the-badge&color=039B8F" alt="Release"></a>
+  <a href="https://github.com/Hamidlegardien/mysticalentro-ae/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/Hamidlegardien/mysticalentro-ae/build.yml?style=for-the-badge" alt="Build"></a>
   <img src="https://img.shields.io/badge/NeoForge-1.21%20%7C%201.21.1%20%7C%2026.1.2-036674?style=for-the-badge" alt="NeoForge">
   <img src="https://img.shields.io/badge/license-MIT-65E883?style=for-the-badge" alt="MIT">
 </p>
@@ -42,7 +42,7 @@
 
 ## 📦 Téléchargement
 
-Prendre le jar correspondant à ta version dans la [dernière release](https://github.com/Hamidlegardien/mysticalentro/releases/latest) :
+Prendre le jar correspondant à ta version dans la [dernière release](https://github.com/Hamidlegardien/mysticalentro-ae/releases/latest) :
 
 | Minecraft | Loader | Fichier |
 |---|---|---|

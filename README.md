@@ -39,6 +39,7 @@
   (table de craft 3×3 ou Infusion Altar).
 - Essence → crystal : `EEE / E E / EEE` → **4 Entro Crystal**.
 - Graine, essence et fleur sont teintées à la couleur de l'Entro Crystal (`#039B8F`).
+- **Botany Pots** (1.21 / 1.21.1) : la graine pousse dans un Botany Pot si [Botany Pots – Mystical Agriculture Compat](https://modrinth.com/mod/botany-pots-mystical-agriculture-compat) est installé (sol : Supremium Farmland). Ce mod n'existe pas en 26.1.2.
 
 ## 📦 Téléchargement
 

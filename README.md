@@ -1,4 +1,4 @@
-# Mystical Entro
+# MysticalEntro AE
 
 Add-on **Mystical Agriculture × Extended AE** : ajoute une graine **Entro** (tier 5) qui produit
 l'**Entro Crystal** d'Extended AE.
@@ -59,7 +59,7 @@ Aucune. (Non vérifié : désactivation de la crop via les options de Mystical A
 - **Forge 1.20.1 : non supporté.** Extended AE 1.20.1 n'a pas le système Entro.
 - **26.1.2 : pas encore.** Faisable (les trois mods existent), à faire une fois 1.21.1 validé.
 - **1.21 (pas .1) : non ciblé.** Extended AE n'y est plus maintenu depuis 08/2024.
-- Textures : textures génériques de Mystical Agriculture (gemme), teintées en violet.
+- Textures : textures génériques de Mystical Agriculture (gemme), teintées à la couleur de l'Entro Crystal (`#039B8F`).
 - Le **Shard** (`extendedae:entro_shard`) n'est pas ciblé : c'est un sous-produit (8 shards → 1 crystal).
 
 ## Build

@@ -23,7 +23,7 @@ public final class EntroPlugin implements IMysticalAgriculturePlugin {
             CropTier.FIVE,
             CropType.RESOURCE,
             new CropTextures(CropTextures.FLOWER_INGOT_BLANK, CropTextures.ESSENCE_GEM_BLANK),
-            0x9C5BE0,
+            0x039B8F, // sampled from extendedae:textures/item/entro_crystal.png
             LazyIngredient.tag("c:gems/entro")); // ExtendedAE's tag for extendedae:entro_crystal
 
     @Override

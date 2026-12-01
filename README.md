@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Add-on Mystical Agriculture × Extended AE</b> : une graine <b>Entro</b> (tier 5) qui fait pousser
+  <b>Add-on Mystical Agriculture × Extended AE</b> : une graine <b>Entro</b> (tier 6) qui fait pousser
   l'<b>Entro Crystal</b> d'Extended AE, au lieu de surveiller des Budding Entroized Fluix qui se dégradent.
 </p>
 
@@ -24,26 +24,26 @@
   </tr>
   <tr align="center">
     <td>
-      4 × <img src="https://raw.githubusercontent.com/GlodBlock/ExtendedAE/1.21.1-neoforge/src/main/resources/assets/extendedae/textures/item/entro_crystal.png" width="32" alt="Entro Crystal"> Entro Crystal<br>
-      4 × <img src="https://raw.githubusercontent.com/BlakeBr0/MysticalAgriculture/1.21/src/main/resources/assets/mysticalagriculture/textures/item/supremium_essence.png" width="32" alt="Supremium Essence"> Supremium Essence<br>
+      2 × <img src="https://raw.githubusercontent.com/GlodBlock/ExtendedAE/1.21.1-neoforge/src/main/resources/assets/extendedae/textures/item/entro_crystal.png" width="32" alt="Entro Crystal"> Entro Crystal<br>
+      2 × Netherite Ingot<br>
+      4 × <img src="https://raw.githubusercontent.com/BlakeBr0/MysticalAgradditions/1.21/src/main/resources/assets/mysticalagradditions/textures/item/insanium_essence.png" width="32" alt="Insanium Essence"> Insanium Essence<br>
       1 × <img src="https://raw.githubusercontent.com/BlakeBr0/MysticalAgriculture/1.21/src/main/resources/assets/mysticalagriculture/textures/item/prosperity_seed_base.png" width="32" alt="Prosperity Seed Base"> Prosperity Seed Base
     </td>
     <td>➜</td>
-    <td><img src="docs/icon.png" width="64" alt="Entro seeds"><br>Entro Seeds<br><sub>sur Supremium Farmland</sub></td>
+    <td><img src="docs/icon.png" width="64" alt="Entro seeds"><br>Entro Seeds<br><sub>sur Insanium Farmland</sub></td>
     <td>➜</td>
     <td>8 × Entro Essence<br>⬇<br>4 × <img src="https://raw.githubusercontent.com/GlodBlock/ExtendedAE/1.21.1-neoforge/src/main/resources/assets/extendedae/textures/item/entro_crystal.png" width="32" alt="Entro Crystal"> Entro Crystal</td>
   </tr>
 </table>
 
 - La graine se fabrique **uniquement sur l'Infusion Altar** : Prosperity Seed Base sur l'autel,
-  4 Entro Crystal + 4 Supremium Essence sur les 8 piédestaux. Recette générée par Mystical Agriculture,
-  comme pour toutes les graines tier 5. Pas de recette à la table de craft, même si `seedCraftingRecipes`
-  est activé dans la config de Mystical Agriculture.
+  2 Entro Crystal + 2 Netherite Ingot + 4 Insanium Essence sur les 8 piédestaux. Recette propre au mod
+  (pas celle générée par Mystical Agriculture) ; aucune recette à la table de craft.
 - **JEI** : les deux recettes (autel et essence → crystal) s'affichent dans JEI, via l'intégration JEI
   de Mystical Agriculture. Rien à installer en plus que JEI.
 - Essence → crystal : `EEE / E E / EEE` → **4 Entro Crystal**.
 - Graine, essence et fleur sont teintées à la couleur de l'Entro Crystal (`#039B8F`).
-- **Botany Pots** (1.21 / 1.21.1) : la graine pousse dans un Botany Pot si [Botany Pots – Mystical Agriculture Compat](https://modrinth.com/mod/botany-pots-mystical-agriculture-compat) est installé (sol : Supremium Farmland). Ce mod n'existe pas en 26.1.2.
+- **Botany Pots** (1.21 / 1.21.1) : la graine pousse dans un Botany Pot si [Botany Pots – Mystical Agriculture Compat](https://modrinth.com/mod/botany-pots-mystical-agriculture-compat) est installé (sol : Insanium Farmland). Ce mod n'existe pas en 26.1.2.
 
 ## 📦 Téléchargement
 
@@ -62,6 +62,7 @@ Le déposer dans `mods/` avec les dépendances ci-dessous. Aucune configuration.
 |---|---|---|
 | NeoForge | 21.0.143+ | 26.1.2.109+ |
 | [Mystical Agriculture](https://modrinth.com/mod/mystical-agriculture) | 8.0.29+ | 9.0.11+ |
+| [Mystical Agradditions](https://modrinth.com/mod/mystical-agradditions) (tier 6) | 8.0.15+ | 9.0.4+ |
 | [Cucumber](https://modrinth.com/mod/cucumber) (requis par MA) | 8.0.16+ | 9.0.8+ |
 | [Extended AE](https://modrinth.com/mod/extended-ae) | 1.21-1.2.2-neoforge+ | 26.1-1.0.3-neoforge+ |
 | [Applied Energistics 2](https://modrinth.com/mod/ae2) | 19.0.18-beta+ | 26.1.14-beta+ |
@@ -81,7 +82,7 @@ Les items portent le namespace `mysticalagriculture` : c'est Mystical Agricultur
 
 ## ⚖️ Équilibrage
 
-- **Tier 5** : l'Entro dérive du Fluix (tier 4 dans MA). Un tier 6 demanderait Mystical Agradditions.
+- **Tier 6** (Insanium, via Mystical Agradditions) avec 2 Netherite Ingot dans la recette : une graine de fin de partie.
 - **8 → 4** : entre Certus/Fluix (8 → 6) et les gemmes tier 5 (Diamond 9 → 1). Un Budding Entroized Fluix
   (1 bloc de Fluix + ½ Entro Seed) donne ~10 crystals avant de se dégrader : plus rare que le Fluix,
   bien moins cher qu'un diamant.

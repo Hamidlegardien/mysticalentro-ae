@@ -40,6 +40,7 @@ subprojects {
         // Dev runs only (runClient/runServer), not bundled.
         runtimeOnly "maven.modrinth:mystical-agriculture:${mysticalagriculture_version}"
         runtimeOnly "maven.modrinth:cucumber:${cucumber_version}"
+        runtimeOnly "maven.modrinth:mystical-agradditions:${mysticalagradditions_version}"
         runtimeOnly "maven.modrinth:ae2:${ae2_version}"
         runtimeOnly "maven.modrinth:extended-ae:${extendedae_version}"
         runtimeOnly "maven.modrinth:glodium:${glodium_version}"
@@ -53,6 +54,7 @@ subprojects {
                 neo_version_range: neo_version_range,
                 minecraft_version_range: minecraft_version_range,
                 mysticalagriculture_version_range: mysticalagriculture_version_range,
+                mysticalagradditions_version_range: mysticalagradditions_version_range,
                 extendedae_version_range: extendedae_version_range,
                 ae2_version_range: ae2_version_range,
         ]

@@ -33,6 +33,13 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies.${mod_id}]]
+modId="mysticalagradditions"
+type="required"
+versionRange="${mysticalagradditions_version_range}"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
 modId="extendedae"
 type="required"
 versionRange="${extendedae_version_range}"

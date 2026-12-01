@@ -59,6 +59,7 @@ jobs:
           java: 21
           dependencies: |
             mystical-agriculture(required){modrinth:mystical-agriculture}{curseforge:mystical-agriculture}
+            mystical-agradditions(required){modrinth:mystical-agradditions}{curseforge:mystical-agradditions}
             cucumber(required){modrinth:cucumber}{curseforge:cucumber}
             extended-ae(required){modrinth:extended-ae}{curseforge:ex-pattern-provider}
             ae2(required){modrinth:ae2}{curseforge:applied-energistics-2}
@@ -80,6 +81,7 @@ jobs:
           java: 25
           dependencies: |
             mystical-agriculture(required){modrinth:mystical-agriculture}{curseforge:mystical-agriculture}
+            mystical-agradditions(required){modrinth:mystical-agradditions}{curseforge:mystical-agradditions}
             cucumber(required){modrinth:cucumber}{curseforge:cucumber}
             extended-ae(required){modrinth:extended-ae}{curseforge:ex-pattern-provider}
             ae2(required){modrinth:ae2}{curseforge:applied-energistics-2}

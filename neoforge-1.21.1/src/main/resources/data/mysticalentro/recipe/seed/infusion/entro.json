@@ -1,0 +1,55 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "extendedae"
+    },
+    {
+      "type": "mysticalagriculture:crop_enabled",
+      "crop": "mysticalentro:entro"
+    }
+  ],
+  "input": {
+    "type": "mysticalagriculture:crop_component",
+    "component": "seed",
+    "crop": "mysticalentro:entro"
+  },
+  "ingredients": [
+    {
+      "tag": "c:gems/entro"
+    },
+    {
+      "type": "mysticalagriculture:crop_component",
+      "component": "essence",
+      "crop": "mysticalentro:entro"
+    },
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "type": "mysticalagriculture:crop_component",
+      "component": "essence",
+      "crop": "mysticalentro:entro"
+    },
+    {
+      "tag": "c:gems/entro"
+    },
+    {
+      "type": "mysticalagriculture:crop_component",
+      "component": "essence",
+      "crop": "mysticalentro:entro"
+    },
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "type": "mysticalagriculture:crop_component",
+      "component": "essence",
+      "crop": "mysticalentro:entro"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:entro_seeds"
+  }
+}
